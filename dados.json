@@ -1,5 +1,5 @@
 {
- "atualizado": "29/12/2026 09:47",
+ "atualizado": "29/12/2026 10:10",
  "avisos": [
   {
    "k": "c530ead862c75a83",
@@ -120,8 +120,8 @@
   "https://www.in.gov.br/web/dou/-/extrato-de-termo-aditivo-752996195"
  ],
  "fontes": {
-  "https://www.diariomunicipal.com.br/ama/": "FALHA: HTTPSConnectionPool(host='www.diariomunicipal.com.br', port=443): Max retries exceeded with url: /ama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.diariomunicipal.com.br', port=443) at 0x7f07f3ff8860>, 'Connection to www.diariomunicipal.com.br timed out. (connect timeout=300)'))",
-  "https://www.diariomunicipal.com.br/femurn/": "FALHA: HTTPSConnectionPool(host='www.diariomunicipal.com.br', port=443): Max retries exceeded with url: /femurn/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.diariomunicipal.com.br', port=443) at 0x7f07f3ff8f50>, 'Connection to www.diariomunicipal.com.br timed out. (connect timeout=300)'))",
+  "https://www.diariomunicipal.com.br/ama/": "OK",
+  "https://www.diariomunicipal.com.br/femurn/": "OK",
   "https://www.in.gov.br/leiturajornal": "OK"
  },
  "paginas_ignoradas": []
