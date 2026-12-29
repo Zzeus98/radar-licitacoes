@@ -43,7 +43,7 @@ def gemini(texto):
 
 def analisar(texto,uf,link,pagina,d):
     n=norm(texto); titulo=n[:500]
-    cat=next((c for c,ks in CFG['categorias'].items() if any(k in n for k in ks)),None)
+    cat = next((c for c, ks in CFG['categorias'].items() if any(k in n for k in ks)), None)
     proc=achar(r'(?:preg[aã]o|processo|dispensa|concorr[eê]ncia)[^\d\n]{0,40}(\d[\d./-]*/\d{2,4})',texto)
     mun=achar(r'(?:PREFEITURA MUNICIPAL|MUNIC[IÍ]PIO) DE ([A-ZÀ-Ú\' ]{3,40})',texto,'Não identificado').title()
     fim=next((k for k in CFG['ignorar'] if k in titulo),None)
@@ -54,10 +54,11 @@ def analisar(texto,uf,link,pagina,d):
         return
     if not cat or not any(k in n for k in CFG['licitacao']): return
     obj=achar(r'objeto\s*:?\s*(.{20,400}?)(?:\.\s|\n\s*\n|$)',texto.replace('-\n',''),' '.join(texto.split())[:300])
+    if any(w in n for w in ('impress', 'grafic', 'escolar', 'caderno', 'cartilha', 'apostila', 'prova', 'gabarito')): return
     k=hashlib.sha1(f'{uf}|{mun}|{proc}|{norm(obj)[:100]}'.encode()).hexdigest()[:16]
     if any(a['k']==k for a in d['avisos']): return
     a=dict(k=k,uf=uf,c=cat,m=mun,u=achar(r'(secretaria [^\n,.;]{3,60}|fundo municipal [^\n,.;]{3,40})',texto),p=proc,o=obj,d=prazo(texto),
-        v=achar(r'(R\$\s?[\d.]+,\d{2})',texto,'Não informado no aviso'),t=achar(r'([\w.+-]+@[\w-]+\.[\w.]+)',texto,'Não informado no aviso'),
+        v=achar(r'(R\$\s*[\d.,]+)','texto','Não informado no aviso'),t=achar(r'([\w.+-]+@[\w-]+\.[\w.]+)',texto,'Não informado no aviso'),
         x=' '.join(texto.split())[:600],pub=HOJE,fonte=link,pagina=pagina,status='Aberto',status_conferencia='Regra',motivo='')
     ia=gemini(texto)
     if ia:
