@@ -27,4 +27,4 @@ jobs:
           git config user.name radar && git config user.email radar@users.noreply.github.com
           [ -f dados.json ] && git add dados.json
           { git ls-files; git ls-files --others --exclude-standard; } | cut -d/ -f1 | grep -iE '^(entradas_manuais|processados)$' | sort -u | xargs -r git add -A --
-          git diff --cached --quiet || (git commit -m "dados do dia" && git push)
+          git diff --cached --quiet || (git commit -m "dados do dia" && git pull --rebase && git push)
