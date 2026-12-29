@@ -1,0 +1,30 @@
+name: Radar diario
+on:
+  schedule:
+    - cron: '0 12 * * *'   # 09:00 de Brasilia
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: radar
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python robo.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      - name: Salvar dados
+        if: always()
+        run: |
+          git config user.name radar && git config user.email radar@users.noreply.github.com
+          [ -f dados.json ] && git add dados.json
+          { git ls-files; git ls-files --others --exclude-standard; } | cut -d/ -f1 | grep -iE '^(entradas_manuais|processados)$' | sort -u | xargs -r git add -A --
+          git diff --cached --quiet || (git commit -m "dados do dia" && git push)
