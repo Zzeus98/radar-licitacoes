@@ -1,7 +1,7 @@
 {"administradores":["eduardocarvalhoo468@gmail.com","carlosromeiro1708@gmail.com"],
 "destinatarios":["eduardocarvalhoo468@gmail.com","carlosromeiro1708@gmail.com"],
 "fontes":[{"uf":"AL","tipo":"sigpub","url":"https://www.diariomunicipal.com.br/ama/"},{"uf":"RN","tipo":"sigpub","url":"https://www.diariomunicipal.com.br/femurn/"},{"uf":"*","tipo":"dou","url":"https://www.in.gov.br/leiturajornal"}],
-"categorias":{"Nutrição":["dieta enteral","dietas enterais","formula infantil","suplemento","nutricao enteral"],"Farmácia":["seringa","agulha","equipo","sonda","bomba de infusao","insumos hospitalares"]},
+"categorias":{"Nutrição":["dieta enteral","dietas enterais","formula infantil","alimentos nutricionais","Nutricao parenteral","suplemento","nutricao enteral"],"Farmácia":["seringa","agulha","equipo","sonda","bomba de infusao","insumos hospitalares"]},
 "licitacao":["pregao","dispensa","concorrencia","chamamento","licitacao","credenciamento","cotacao"],
 "ignorar":["homologacao","extrato","revogacao","cancelad","anulacao","resultado","adjudicacao"],
 "limite_ia":40}
