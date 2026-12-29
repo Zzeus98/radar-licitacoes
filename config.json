@@ -1,7 +1,7 @@
 {"administradores":["eduardocarvalhoo468@gmail.com","carlosromeiro1708@gmail.com"],
 "destinatarios":["eduardocarvalhoo468@gmail.com","carlosromeiro1708@gmail.com"],
 "fontes":[{"uf":"AL","tipo":"sigpub","url":"https://www.diariomunicipal.com.br/ama/"},{"uf":"RN","tipo":"sigpub","url":"https://www.diariomunicipal.com.br/femurn/"},{"uf":"*","tipo":"dou","url":"https://www.in.gov.br/leiturajornal"}],
-"categorias":{"Nutrição":["dieta enteral","dietas enterais","leites","formula infantil","genero alimenticio", "Fornecimento","alimentos nutricionais","Nutricao parenteral","suplemento","suplementos","nutricao enteral"],"Farmácia":["seringa","agulha","medicamentos","equipo","sonda","bomba de infusao","insumos hospitalares"]},
-"licitacao":["pregao","dispensa","concorrencia","chamamento","licitacao","credenciamento","cotacao"],
+"categorias":{"Nutrição":["dieta enteral","dietas enterais","leites","formula infantil","dieta enteral","genero alimenticio", "Fornecimento de alimentos","alimentos nutricionais","Nutricao parenteral","suplemento","suplementos","nutricao enteral"],"Farmácia":["seringa","agulha","medicamentos de ordem judicial","medicamentos","equipo","farmacia basica","insumo farmacêutico","imunobiologico","hospitalar","soro","correlato","descartaveis","sonda","bomba de infusao","insumos hospitalares"]},
+"licitacao":["pregao","dispensa","concorrencia","chamamento","licitacao","aviso de cotacao","dispensa eletronica","solicitação de cotação", "registro de preço","srp","emergencial","credenciamento","cotacao"],
 "ignorar":["homologacao","extrato","revogacao","cancelad","anulacao","resultado","adjudicacao"],
 "limite_ia":40}
