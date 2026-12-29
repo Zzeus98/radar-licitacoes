@@ -1,1 +1,21 @@
-{"atualizado":"","avisos":[],"lidos":[],"fontes":{},"paginas_ignoradas":[]}
+{
+ "atualizado": "29/12/2026 07:54",
+ "avisos": [],
+ "lidos": [
+  "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=9878&i=publicado_115461_2026-12-28_v2p1.pdf",
+  "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=296&i=publicado_117747_2026-12-28_v1p1.pdf",
+  "https://www.in.gov.br/web/dou/-/aviso-de-licitacao-752971723",
+  "https://www.in.gov.br/web/dou/-/extrato-de-convenio-752861148",
+  "https://www.in.gov.br/web/dou/-/aviso-de-licitacao-752883836",
+  "https://www.in.gov.br/web/dou/-/aviso-de-licitacao-752901055",
+  "https://www.in.gov.br/web/dou/-/aviso-de-licitacao-752970926",
+  "https://www.in.gov.br/web/dou/-/aviso-de-licitacao-752989034",
+  "https://www.in.gov.br/web/dou/-/aviso-de-licitacao-752857267"
+ ],
+ "fontes": {
+  "https://www.diariomunicipal.com.br/ama/": "OK",
+  "https://www.diariomunicipal.com.br/femurn/": "OK",
+  "https://www.in.gov.br/leiturajornal": "OK"
+ },
+ "paginas_ignoradas": []
+}
