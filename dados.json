@@ -1,5 +1,5 @@
 {
- "atualizado": "01/01/2027 09:44",
+ "atualizado": "02/01/2027 09:37",
  "avisos": [
   {
    "k": "c530ead862c75a83",
@@ -744,7 +744,7 @@
  "fontes": {
   "https://www.diariomunicipal.com.br/ama/": "OK",
   "https://www.diariomunicipal.com.br/femurn/": "OK",
-  "https://www.in.gov.br/leiturajornal": "OK"
+  "https://www.in.gov.br/leiturajornal": "FALHA: 502 Server Error: Bad Gateway for url: https://www.in.gov.br/leiturajornal?secao=do3&data=02-01-2027"
  },
  "paginas_ignoradas": []
 }
